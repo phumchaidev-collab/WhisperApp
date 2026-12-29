@@ -26,3 +26,5 @@ macOS menu-bar dictation app (Swift) — กด Fn ค้างแล้วพ�
 
 - Submit sitemap ใน Google Search Console (user ต้องทำเอง)
 - JSON-LD `softwareVersion` + `downloadUrl` ใน `docs/index.html` ต้องอัปเดตทุกครั้งที่ออกเวอร์ชันใหม่
+
+@AGENTS.md
